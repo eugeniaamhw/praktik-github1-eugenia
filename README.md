@@ -12,3 +12,5 @@ Mempelajari penggunaan GitHub untuk mengelola repository dan file.
 Eugenia Miracle Hanna Wibowo
 # Program Studi
 Sistem Informasi Bisnis - Universitas Pradita
+# Branch Practice
+This section was added using new branch.
